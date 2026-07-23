@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Neeter Options</title>
+  <style>
+    body {
+      font: 14px -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 16px;
+      min-width: 460px;
+    }
+    h1 { font-size: 16px; margin: 0 0 4px; }
+    .hint { color: #666; font-size: 12px; margin: 0 0 12px; }
+    .row { display: flex; gap: 8px; margin-bottom: 8px; }
+    .row input {
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .row .label { flex: 3; }
+    .row .host { flex: 2; }
+    .row button {
+      border: none;
+      background: none;
+      color: #b00;
+      font-size: 16px;
+      cursor: pointer;
+      padding: 0 4px;
+    }
+    .actions { margin-top: 12px; }
+    .actions button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-right: 8px;
+    }
+    #add { background: #e7e7e8; }
+    #save { background: #1d9bf0; color: #fff; }
+    #save:hover { background: #1a8cd8; }
+    #status { color: #2e7d32; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>Share-menu items</h1>
+  <p class="hint">
+    Each row adds one option to X's share menu. Copied links become
+    <code>https://&lt;host&gt;/user/status/123…</code> Host only — no
+    <code>https://</code>. Tip: <code>fixupx.com</code> / <code>vxtwitter.com</code>
+    give rich Discord embeds; <code>nitter.net</code> is viewable without an X account.
+  </p>
+  <div id="rows"></div>
+  <div class="actions">
+    <button id="add">+ Add item</button>
+    <button id="save">Save</button>
+    <span id="status"></span>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
