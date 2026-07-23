@@ -64,3 +64,7 @@ itself doesn't know which post it belongs to. The content script:
 - No data leaves your browser — no background scripts, no network requests.
   Permissions are just `clipboardWrite` and `storage` (for your configured
   menu items).
+
+## License
+
+[MIT](LICENSE)
